@@ -1,0 +1,6 @@
+{
+  "name": "Recept Studio — Od Instagram brenda do 3 objave",
+  "description": "Ponovljivi 5-fazni AI sustav za analizu Instagram brenda, planiranje sadržaja i izradu tri gotove objave s promptovima, receptom i PDF osvrtom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
