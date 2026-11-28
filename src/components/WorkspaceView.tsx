@@ -559,9 +559,9 @@ export const WorkspaceView: React.FC<WorkspaceViewProps> = ({
   };
 
   return (
-    <div className="mx-auto flex max-w-[1360px] flex-col gap-8 lg:flex-row">
+    <div className="mx-auto flex max-w-340 flex-col gap-8 lg:flex-row">
       {/* Sidebar */}
-      <aside className="w-full shrink-0 space-y-5 lg:w-[272px]">
+      <aside className="w-full shrink-0 space-y-5 lg:w-68">
         <div className="rounded-xl border border-stone-200 bg-white p-4">
           <p className="text-xs font-semibold text-stone-500">Odabir studija / brenda</p>
           <div className="mt-2.5 flex flex-col gap-1">
@@ -927,7 +927,7 @@ export const WorkspaceView: React.FC<WorkspaceViewProps> = ({
                           : 'border-stone-200 bg-white hover:border-stone-300'
                       }`}
                     >
-                      <div className="aspect-[4/3] w-full overflow-hidden bg-stone-100">
+                      <div className="aspect-4/3 w-full overflow-hidden bg-stone-100">
                         <img
                           src={refImg.url}
                           alt={refImg.name}

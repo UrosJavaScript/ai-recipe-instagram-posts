@@ -21,11 +21,11 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Dida Boža — AI Content Studio',
+  title: 'AI Content Studio',
   description:
-    'Dida Boža — AI Content Studio: ponovljivi 5-fazni sustav za analizu brenda, planiranje sadržaja i izradu tri gotove Instagram objave.',
+    'AI Content Studio: ponovljivi 5-fazni sustav za analizu brenda, planiranje sadržaja i izradu tri gotove Instagram objave.',
   openGraph: {
-    title: 'Dida Boža — AI Content Studio',
+    title: 'AI Content Studio',
     description:
       'Ponovljivi 5-fazni sustav za analizu Instagram brenda, planiranje sadržaja i izradu tri gotove objave.',
     type: 'website',
